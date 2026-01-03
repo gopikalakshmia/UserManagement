@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BL/BL.csproj" Id="e9c9e8ee-743f-49dd-af7a-6f8a0ff5e826" />
+  <Project Path="DL/DL.csproj" />
+  <Project Path="UserManagement/UserManagement.csproj" />
+</Solution>
